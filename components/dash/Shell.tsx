@@ -16,7 +16,7 @@ export type Me = {
   role: string;
   first_name: string;
   last_name: string;
-  user: { email: string; phone: string };
+  user: { id: string; email: string; phone: string };
   patient?: {
     network_id: string;
     state: string | null;
@@ -78,6 +78,11 @@ export function Svg({ d, size = 20 }: { d: string; size?: number }) {
       <path d={d} />
     </svg>
   );
+}
+
+function crumb(path: string) {
+  const part = path.split("/")[2] ?? "";
+  return part ? part[0].toUpperCase() + part.slice(1) : "Dashboard";
 }
 
 const icons = {
@@ -246,7 +251,7 @@ export default function Shell({
               >
                 <Svg d={icons.menu} />
               </button>
-              <p className={s.crumb}>{current?.label ?? "Dashboard"}</p>
+              <p className={s.crumb}>{current?.label ?? crumb(path)}</p>
               <div className={s.topRight}>
                 <button
                   className={s.iconBtn}

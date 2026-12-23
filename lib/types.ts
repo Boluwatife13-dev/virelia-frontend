@@ -1,8 +1,12 @@
 export type Appointment = {
   id: string;
+  patient_id?: string;
+  patient_name?: string;
+  network_id?: string;
   doctor_name: string;
   facility_name: string;
   starts_at: string;
+  ends_at?: string;
   status: string;
   reason: string | null;
 };
@@ -139,3 +143,35 @@ export type Allergy = {
   reaction: string | null;
   severity: string;
 };
+
+export type Vaccine = {
+  id: string;
+  vaccine: string;
+  dose_number: number;
+  given_on: string;
+  batch_no: string | null;
+  next_due: string | null;
+  hospital: string;
+};
+
+export type TimeOff = {
+  id: string;
+  starts_on: string;
+  ends_on: string;
+  reason: string | null;
+};
+
+export type Hours = { weekday: number; starts: string; ends: string };
+
+export type DoctorCard = {
+  id: string;
+  first_name: string;
+  last_name: string;
+  specialty: string | null;
+  facility_name: string;
+  fee_naira: number;
+  slot_minutes: number;
+  bio: string | null;
+};
+
+export type Hospital = { id: string; name: string };
