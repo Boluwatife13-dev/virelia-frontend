@@ -1,0 +1,113 @@
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 48px 20px;
+  background: #fff;
+  color: #000;
+}
+
+.card {
+  width: 100%;
+  max-width: 560px;
+  background: #fff;
+  border: 1px solid #dde7e3;
+  border-radius: 16px;
+  padding: 40px 32px;
+}
+
+.title {
+  font-size: 30px;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+
+.text {
+  color: #5b6b67;
+  line-height: 1.6;
+  margin: 0 0 28px;
+}
+
+.list {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+}
+
+.row {
+  display: grid;
+  gap: 4px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #edf2f0;
+}
+
+.row:last-child {
+  border: 0;
+  padding-bottom: 0;
+}
+
+.label {
+  font-size: 14px;
+  color: #5b6b67;
+}
+
+.value {
+  margin: 0;
+  color: #000;
+  text-decoration: none;
+}
+
+.tag {
+  display: inline-block;
+  margin-bottom: 28px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #eef7f2;
+  color: #0f8a4b;
+  font-size: 14px;
+}
+
+.big {
+  margin: 0 0 8px;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1;
+  color: #0f8a4b;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 10px;
+  background: #0f8a4b;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #0b6e3c;
+}
+:global([data-theme="dark"]) .page {
+  background: #0b0f0d;
+  color: #fff;
+}
+
+:global([data-theme="dark"]) .card {
+  border-color: #1f2a24;
+  background: #121a16;
+}
+
+:global([data-theme="dark"]) .title,
+:global([data-theme="dark"]) .value {
+  color: #fff;
+}
+
+:global([data-theme="dark"]) .text,
+:global([data-theme="dark"]) .label {
+  color: #9fb0a7;
+}
+
+:global([data-theme="dark"]) .row {
+  border-color: #1f2a24;
+}
