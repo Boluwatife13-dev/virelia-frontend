@@ -49,6 +49,40 @@ const hospital = (
   </Icon>
 );
 
+const person = (
+  <Icon>
+    <circle cx="12" cy="8" r="4" />
+    <path d="M4 21a8 8 0 0 1 16 0" />
+  </Icon>
+);
+
+const shield = (
+  <Icon>
+    <path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" />
+  </Icon>
+);
+
+const guide = [
+  {
+    icon: person,
+    title: "Patients",
+    text: "Help with your account, records or bookings",
+    email: "support@virelia.ng",
+  },
+  {
+    icon: hospital,
+    title: "Hospitals",
+    text: "Joining Virelia or onboarding your staff",
+    email: "hospitals@virelia.ng",
+  },
+  {
+    icon: shield,
+    title: "Data protection",
+    text: "Requests about your personal data",
+    email: "dpo@virelia.ng",
+  },
+];
+
 const lines = [
   {
     icon: mail,
@@ -95,6 +129,7 @@ export default function Contact() {
     <>
       <Navbar />
       <section className={s.hero}>
+        <div>
         <span className={s.pill}>We are here to help</span>
         <h1>Talk to the Virelia team</h1>
         <p>
@@ -109,10 +144,23 @@ export default function Contact() {
             {phone} Call us
           </a>
         </div>
+        </div>
+        <aside className={s.guide}>
+          <p className={s.guideTitle}>Who to contact</p>
+          {guide.map((g) => (
+            <div key={g.title} className={s.guideRow}>
+              <span className={s.icon}>{g.icon}</span>
+              <div>
+                <b>{g.title}</b>
+                <small>{g.text}</small>
+                <a href={`mailto:${g.email}`}>{g.email}</a>
+              </div>
+            </div>
+          ))}
+        </aside>
       </section>
 
-      <section className={s.wrap}>
-        <div className={s.form}>
+      <section className={s.wrap}>        <div className={s.form}>
           <h2 className={s.formTitle}>Send us a message</h2>
           <p className={s.formText}>
             Fill in the form and we will reply by email.
