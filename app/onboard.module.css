@@ -1,0 +1,539 @@
+.page {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.9fr) 1.3fr;
+  min-height: calc(100vh - 80px);
+}
+
+.side {
+  position: relative;
+  overflow: hidden;
+  padding: 64px 5vw;
+  background: linear-gradient(160deg, #0f8a4b, #0a5c33 70%, #063d22);
+  color: #fff;
+}
+
+.side::after {
+  content: "";
+  position: absolute;
+  right: -120px;
+  bottom: -120px;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  border: 60px solid rgba(255, 255, 255, 0.06);
+}
+
+.side h1 {
+  margin: 0 0 14px;
+  font-size: 38px;
+  line-height: 1.12;
+}
+
+.side > p {
+  max-width: 420px;
+  margin: 0 0 36px;
+  color: #d4efe0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.points {
+  display: grid;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.points li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.points b {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.points small {
+  color: #c4e6d3;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.pointIcon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.sideFoot {
+  position: relative;
+  z-index: 1;
+  margin-top: 40px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.22);
+  color: #e3f5eb;
+  font-size: 14px;
+}
+
+.sideFoot a {
+  color: #fff;
+  font-weight: 700;
+}
+
+.main {
+  display: grid;
+  align-content: center;
+  padding: 56px 6vw;
+  background: #f6faf8;
+}
+
+.card {
+  width: 100%;
+  max-width: 620px;
+  padding: 36px;
+  border: 1px solid #e3ebe6;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 30px 60px rgba(15, 60, 38, 0.08);
+}
+
+.card h2 {
+  margin: 0 0 6px;
+  color: #000;
+  font-size: 24px;
+}
+
+.lead {
+  margin: 0 0 26px;
+  color: #5b6b63;
+}
+
+.steps {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.step {
+  flex: 1;
+}
+
+.bar {
+  height: 6px;
+  margin-bottom: 8px;
+  border-radius: 99px;
+  background: #e3ebe6;
+}
+
+.stepOn .bar {
+  background: #0f8a4b;
+}
+
+.step span {
+  color: #8a9a92;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.stepOn span {
+  color: #0f8a4b;
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 7px;
+  color: #1d2b24;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.field small {
+  color: #7a8a82;
+  font-weight: 400;
+}
+
+.input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #d5ded9;
+  border-radius: 12px;
+  background: #fff;
+  color: #000;
+  font: inherit;
+  font-weight: 400;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  outline: 2px solid #0f8a4b;
+  border-color: transparent;
+}
+
+.code {
+  letter-spacing: 6px;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+}
+
+.btn,
+.ghost {
+  padding: 13px 22px;
+  border-radius: 12px;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn {
+  border: 0;
+  background: #0f8a4b;
+  color: #fff;
+}
+
+.btn:hover {
+  background: #0b6f3c;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.ghost {
+  border: 1px solid #d5ded9;
+  background: #fff;
+  color: #000;
+}
+
+.ghost:hover {
+  border-color: #0f8a4b;
+}
+
+.check {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  color: #4a5a52;
+  font-size: 14px;
+}
+
+.check input {
+  margin-top: 3px;
+  accent-color: #0f8a4b;
+}
+
+.error {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #fdecea;
+  color: #b3261e;
+  font-size: 14px;
+}
+
+.note {
+  margin: 0;
+  color: #5b6b63;
+  font-size: 14px;
+}
+
+.note a,
+.lead a {
+  color: #0f8a4b;
+  font-weight: 700;
+}
+
+.done {
+  display: grid;
+  justify-items: start;
+  gap: 14px;
+}
+
+.tick {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #e3f4ea;
+  color: #0f8a4b;
+}
+
+.ticket {
+  width: 100%;
+  padding: 20px;
+  border: 2px dashed #0f8a4b;
+  border-radius: 16px;
+  background: #f1f9f4;
+  box-sizing: border-box;
+}
+
+.ticket small {
+  color: #0f8a4b;
+  font-weight: 700;
+}
+
+.ticket strong {
+  display: block;
+  margin: 4px 0;
+  color: #000;
+  font-size: 30px;
+  letter-spacing: 3px;
+}
+
+.drops {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  width: 100%;
+}
+
+.drop {
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  padding: 22px 14px;
+  border: 1.5px dashed #c3d3ca;
+  border-radius: 16px;
+  background: #fafcfb;
+  color: #1d2b24;
+  text-align: center;
+  cursor: pointer;
+}
+
+.drop:hover {
+  border-color: #0f8a4b;
+}
+
+.drop input {
+  display: none;
+}
+
+.drop small {
+  color: #7a8a82;
+}
+
+.dropOk {
+  border-style: solid;
+  border-color: #0f8a4b;
+  background: #f1f9f4;
+}
+
+.dropIcon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #e3f4ea;
+  color: #0f8a4b;
+}
+
+.timeline {
+  display: grid;
+  gap: 0;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline li {
+  position: relative;
+  display: flex;
+  gap: 16px;
+  padding-bottom: 22px;
+}
+
+.timeline li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: 34px;
+  bottom: 0;
+  left: 16px;
+  width: 2px;
+  background: #e3ebe6;
+}
+
+.timeline .past::before {
+  background: #0f8a4b;
+}
+
+.dot {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #e3ebe6;
+  color: #8a9a92;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.past .dot,
+.now .dot {
+  background: #0f8a4b;
+  color: #fff;
+}
+
+.bad .dot {
+  background: #b3261e;
+  color: #fff;
+}
+
+.now .dot {
+  box-shadow: 0 0 0 6px rgba(15, 138, 75, 0.18);
+}
+
+.timeline b {
+  display: block;
+  color: #000;
+}
+
+.timeline small {
+  color: #5b6b63;
+  font-size: 14px;
+}
+
+:global([data-theme="dark"]) .main {
+  background: #0b0f0d;
+}
+
+:global([data-theme="dark"]) .card {
+  border-color: #1f2a24;
+  background: #121a16;
+  box-shadow: none;
+}
+
+:global([data-theme="dark"]) .card h2,
+:global([data-theme="dark"]) .ticket strong,
+:global([data-theme="dark"]) .timeline b {
+  color: #fff;
+}
+
+:global([data-theme="dark"]) .field,
+:global([data-theme="dark"]) .drop {
+  color: #e8efeb;
+}
+
+:global([data-theme="dark"]) .lead,
+:global([data-theme="dark"]) .note,
+:global([data-theme="dark"]) .check,
+:global([data-theme="dark"]) .timeline small {
+  color: #9fb0a7;
+}
+
+:global([data-theme="dark"]) .input,
+:global([data-theme="dark"]) .ghost {
+  border-color: #2a3830;
+  background: #0b0f0d;
+  color: #fff;
+}
+
+:global([data-theme="dark"]) .bar,
+:global([data-theme="dark"]) .dot,
+:global([data-theme="dark"]) .timeline li:not(:last-child)::before {
+  background: #1f2a24;
+}
+
+:global([data-theme="dark"]) .stepOn .bar,
+:global([data-theme="dark"]) .past .dot,
+:global([data-theme="dark"]) .now .dot,
+:global([data-theme="dark"]) .timeline .past::before {
+  background: #19b066;
+}
+
+:global([data-theme="dark"]) .ticket,
+:global([data-theme="dark"]) .drop {
+  border-color: #2a3830;
+  background: #0b0f0d;
+}
+
+:global([data-theme="dark"]) .ticket {
+  border-color: #19b066;
+}
+
+:global([data-theme="dark"]) .dropOk {
+  border-color: #19b066;
+}
+
+:global([data-theme="dark"]) .tick,
+:global([data-theme="dark"]) .dropIcon {
+  background: rgba(25, 176, 102, 0.15);
+  color: #19b066;
+}
+
+:global([data-theme="dark"]) .error {
+  background: rgba(179, 38, 30, 0.18);
+  color: #ff8a80;
+}
+
+@media (max-width: 900px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+
+  .side {
+    padding: 44px 6vw;
+  }
+
+  .side h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 560px) {
+  .grid,
+  .drops {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 24px;
+  }
+}
+
+.grow {
+  flex: 1;
+  min-width: 200px;
+}
+
+.check a {
+  color: #0f8a4b;
+  font-weight: 700;
+}
+
+.timeline {
+  margin-top: 26px;
+}

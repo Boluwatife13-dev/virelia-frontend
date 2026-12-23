@@ -96,7 +96,7 @@ export default function Overview() {
             shared without your consent.
           </p>
           <div className={s.btns}>
-            <Link href="/hospitals" className={s.heroBtn}>
+            <Link href="/patient/book" className={s.heroBtn}>
               Book a visit
             </Link>
             <Link href="/patient/records" className={s.heroGhost}>
@@ -155,7 +155,7 @@ export default function Overview() {
           ) : (
             <div className={s.soft}>
               <p className={s.muted}>No upcoming visits.</p>
-              <Link href="/hospitals" className={s.btn}>
+              <Link href="/patient/book" className={s.btn}>
                 Find a hospital
               </Link>
             </div>
