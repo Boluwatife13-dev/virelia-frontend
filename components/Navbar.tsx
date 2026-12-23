@@ -6,7 +6,7 @@ const links = [
   ["Home", "/"],
   ["Features", "/features"],
   ["Hospitals", "/hospitals"],
-  ["For hospitals", "/for-hospitals"],
+  ["For hospitals", "/apply"],
   ["FAQs", "/faqs"],
   ["Contact", "/contact"],
 ];
