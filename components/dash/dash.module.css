@@ -1913,3 +1913,7 @@ textarea.input {
     grid-template-columns: 1fr;
   }
 }
+.starRow {
+  color: #e0a400;
+  letter-spacing: 1px;
+}
