@@ -175,3 +175,34 @@ export type DoctorCard = {
 };
 
 export type Hospital = { id: string; name: string };
+
+export type DeskPatient = {
+  id: string;
+  network_id: string;
+  first_name: string;
+  last_name: string;
+  date_of_birth: string;
+  sex: string;
+  phone: string | null;
+  has_login: boolean;
+};
+
+export type LabOrder = Lab & {
+  patient_name: string;
+  network_id: string;
+  notes: string | null;
+};
+
+export type Slot = { starts_at: string; ends_at: string };
+
+export type Consent = {
+  id: string;
+  status: string;
+  patient_name: string;
+  network_id: string;
+  from_hospital: string;
+  to_hospital: string;
+  specialty?: string;
+  reason?: string;
+  created_at: string;
+};
