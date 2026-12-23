@@ -2,10 +2,12 @@ const base = process.env.NEXT_PUBLIC_API_URL;
 
 export class ApiError extends Error {
   status: number;
+  data: Record<string, unknown>;
 
-  constructor(message: string, status: number) {
+  constructor(message: string, status: number, data = {}) {
     super(message);
     this.status = status;
+    this.data = data;
   }
 }
 
@@ -48,7 +50,7 @@ export async function api<T = unknown>(
   const data = await res.json().catch(() => ({}));
 
   if (!res.ok) {
-    throw new ApiError(data.error ?? "Something went wrong", res.status);
+    throw new ApiError(data.error ?? "Something went wrong", res.status, data);
   }
 
   return data as T;
@@ -73,6 +75,7 @@ export async function download(path: string, name: string) {
   a.click();
   URL.revokeObjectURL(url);
 }
+
 export async function image(path: string) {
   let res = await fetch(`${base}${path}`, { credentials: "include" });
 
