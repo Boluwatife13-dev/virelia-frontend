@@ -30,7 +30,8 @@ const hosp = "M4 21V7l8-4 8 4v14M9 21v-5h6v5";
 const naira = (n: number) => `₦${n.toLocaleString("en-NG")}`;
 
 function Book({ d, close }: { d: Doctor; close: () => void }) {
-  const [date, setDate] = useState(iso(new Date()));
+  const [today, setToday] = useState("");
+  const [date, setDate] = useState("");
   const [slots, setSlots] = useState<Slot[] | null>(null);
   const [pick, setPick] = useState("");
   const [reason, setReason] = useState("");
@@ -41,6 +42,13 @@ function Book({ d, close }: { d: Doctor; close: () => void }) {
   const [error, setError] = useState("");
 
   useEffect(() => {
+    const t = iso(new Date());
+    setToday(t);
+    setDate(t);
+  }, []);
+
+  useEffect(() => {
+    if (!date) return;
     setSlots(null);
     setPick("");
     api<{ slots: Slot[] }>(`/doctors/${d.id}/slots?date=${date}`)
@@ -111,7 +119,7 @@ function Book({ d, close }: { d: Doctor; close: () => void }) {
                 className={s.input}
                 type="date"
                 value={date}
-                min={iso(new Date())}
+                min={today}
                 onChange={(e) => e.target.value && setDate(e.target.value)}
               />
             </label>
