@@ -52,7 +52,7 @@ export default function Appointments() {
           <h1 className={s.h1}>Appointments</h1>
           <p className={s.sub}>Your visits across every Virelia hospital.</p>
         </div>
-        <Link href="/hospitals" className={s.btn}>
+        <Link href="/patient/book" className={s.btn}>
           Book a visit
         </Link>
       </div>

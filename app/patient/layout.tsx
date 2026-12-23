@@ -8,6 +8,12 @@ const items: NavItem[] = [
     d: "M3 12l9-8 9 8M5 10v10h5v-6h4v6h5V10",
   },
   {
+    label: "Book a visit",
+    group: "My health",
+    href: "/patient/book",
+    d: "M7 3v4M17 3v4M4 9h16M5 5h14v15H5zM12 12v5M9.5 14.5h5",
+  },
+  {
     label: "Appointments",
     group: "My health",
     href: "/patient/appointments",
