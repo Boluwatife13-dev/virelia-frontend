@@ -109,11 +109,11 @@ export default function Home() {
         <div className={s.stage}>
           <div className={s.phone}>
             <div className={s.idCard}>
-              <small>Virelia network ID</small>
-              <strong>VR-7K2M-9QXA</strong>
+              <small>Your Virelia network ID</small>
+              <strong>VR-XXXX-XXXX</strong>
               <div>
-                <span>Nifemi Adedipe</span>
-                <span>Lagos</span>
+                <span>Your name</span>
+                <span>Your state</span>
               </div>
             </div>
             <div className={s.rows}>
@@ -122,8 +122,8 @@ export default function Home() {
                   <Icon d={cal} size={18} />
                 </span>
                 <div>
-                  <b>Dr. Kemi Balogun</b>
-                  <small>Cardiology, Friday 10:30</small>
+                  <b>Your next visit</b>
+                  <small>Doctor, day and time</small>
                 </div>
               </div>
               <div className={s.rowItem}>
@@ -131,8 +131,8 @@ export default function Home() {
                   <Icon d={lab} size={18} />
                 </span>
                 <div>
-                  <b>Full blood count</b>
-                  <small>Result ready, all normal</small>
+                  <b>Lab results</b>
+                  <small>See them as soon as they're ready</small>
                 </div>
               </div>
               <div className={s.rowItem}>
@@ -140,15 +140,15 @@ export default function Home() {
                   <Icon d={pill} size={18} />
                 </span>
                 <div>
-                  <b>Amlodipine 5mg</b>
-                  <small>Once daily, 30 days</small>
+                  <b>Prescriptions</b>
+                  <small>Your medicines and reminders</small>
                 </div>
               </div>
             </div>
           </div>
           <div className={s.ask}>
-            <p>Lagos Heart Centre is asking for your records</p>
-            <small>For your cardiology referral. Do you agree to share them?</small>
+            <p>A hospital is asking for your records</p>
+            <small>Nothing is shared until you say yes.</small>
             <div className={s.askBtns}>
               <span>Allow</span>
               <span>Decline</span>
